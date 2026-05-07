@@ -1,0 +1,168 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+
+header{
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover{
+    color: #93c5fd;
+}
+
+
+.hero{
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://media.collegedekho.com/media/img/institute/crawled_images/None/MicrosoftTeams-image_60.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-text h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+button{
+    padding: 12px 25px;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #1d4ed8;
+}
+
+
+.features{
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.features h2{
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.feature-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 25px;
+}
+
+.card{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card h3{
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+
+.modules{
+    background-color: #e0ecff;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.modules h2{
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.module-box{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.module{
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.module h3{
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+.module ul{
+    list-style: none;
+}
+
+.module li{
+    margin: 10px 0;
+}
+
+/* Footer */
+
+footer{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
